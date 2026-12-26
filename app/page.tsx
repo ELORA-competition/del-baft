@@ -132,7 +132,7 @@ export default function Home() {
             {/* DELBAFT knitted logo */}
             <div className="mb-6">
               <img
-                src="/images/delbaft-yarn-logo.png"
+                src="/images/new-hero.png"
                 alt="DELBAFT"
                 className="mx-auto block h-auto w-[min(100%,360px)] object-contain md:ml-auto md:mr-0 md:w-[400px]"
               />
